@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carrusel de Imágenes</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Carrusel de Imágenes</h1>
+        
+        <div class="carrusel">
+            <!-- Contenedor de las diapositivas -->
+            <div class="slides" id="slides">
+                <div class="slide">
+                    <img src="a.jpg" alt="Paisaje 1">
+                    <div class="caption">Imagen 1 - Montañas</div>
+                </div>
+                <div class="slide">
+                    <img src="b.jpg" alt="Paisaje 2">
+                    <div class="caption">Imagen 2 - Río</div>
+                </div>
+                <div class="slide">
+                    <img src="c.jpg" alt="Paisaje 3">
+                    <div class="caption">Imagen 3 - Flores</div>
+                </div>
+                <div class="slide">
+                    <img src="d.jpg" alt="Paisaje 4">
+                    <div class="caption">Imagen 4 - Bosque</div>
+                </div>
+                <div class="slide">
+                    <img src="e.jpg" alt="Paisaje 5">
+                    <div class="caption">Imagen 5 - Montaña</div>
+                </div>
+                <div class="slide">
+                    <img src="f.jpg" alt="Paisaje 6">
+                    <div class="caption">Imagen 6 - Atardecer</div>
+                </div>
+            </div>
+
+            <!-- Botones de navegación -->
+            <button class="btn prev" id="btnPrev">❮</button>
+            <button class="btn next" id="btnNext">❯</button>
+        </div>
+
+        <!-- Indicadores (puntos) -->
+        <div class="indicadores" id="indicadores"></div>
+
+        <!-- Controles adicionales -->
+        <div class="controles">
+            <button class="control-btn" id="btnAutoPlay">⏸ Pausar</button>
+            <span class="contador" id="contador">1 / 6</span>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
